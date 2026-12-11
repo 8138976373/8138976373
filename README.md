@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Safvan Puthalath</h1>
-<h3 align="center">Software Engineer | Flutter & Dart | Java | Laravel | REST APIs</h3>
+<h3 align="center">Software Engineer | Flutter & Dart | Java | Kotlin | Laravel | REST APIs</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=8138976373&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -12,7 +12,7 @@
 - 📍 Based in **KSA**
 - ⚙️ Experienced in ERP & business automation systems
 - 🌱 Always exploring state management patterns (GetX, Provider, Bloc)
-- 💬 Ask me about Flutter, Dart, Java,kotlin, Laravel or REST APIs
+- 💬 Ask me about Flutter, Dart, Java, Kotlin , Laravel or REST APIs
 - 🌐 Portfolio: [safvanputhalath.in](https://safvanputhalath.in)
 
 ## 🌐 Socials
