@@ -1,16 +1,54 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋, I'm Safvan Puthalath</h1>
+<h3 align="center">Software Engineer | Flutter & Dart | Java | Laravel | REST APIs</h3>
 
-<!--
-**8138976373/8138976373** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=8138976373&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
 
-Here are some ideas to get you started:
+## 💫 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👨‍💻 I build scalable mobile, web and desktop applications
+- 🏢 Currently working at **iTujar**
+- 📍 Based in **KSA**
+- ⚙️ Experienced in ERP & business automation systems
+- 🌱 Always exploring state management patterns (GetX, Provider, Bloc)
+- 💬 Ask me about Flutter, Dart, Java, Laravel or REST APIs
+- 🌐 Portfolio: [safvanputhalath.in](https://safvanputhalath.in)
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/safvan-puthalath-398093172)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/saftechz)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://safvanputhalath.in)
+
+## 💻 Tech Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [bala_crm](https://github.com/8138976373/bala_crm) | CRM application | Flutter |
+| [Flutter-State-Management](https://github.com/8138976373/Flutter-State-Management) | GetX, Provider and Bloc examples | Dart |
+| [getx_structure](https://github.com/8138976373/getx_structure) | GetX project structure with routing, theming and Dio networking | Dart |
+| [job_tracker](https://github.com/8138976373/job_tracker) | Job application tracker | Dart |
+| [job_tracker_java](https://github.com/8138976373/job_tracker_java) | Job tracker built in Java | Java |
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=8138976373&show_icons=true&theme=default" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=8138976373&layout=compact" height="160" alt="Top languages" />
+</p>
+
+---
+<p align="center">⭐ Thanks for visiting!</p>
