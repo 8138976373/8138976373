@@ -12,7 +12,7 @@
 - 📍 Based in **KSA**
 - ⚙️ Experienced in ERP & business automation systems
 - 🌱 Always exploring state management patterns (GetX, Provider, Bloc)
-- 💬 Ask me about Flutter, Dart, Java, Laravel or REST APIs
+- 💬 Ask me about Flutter, Dart, Java,kotlin, Laravel or REST APIs
 - 🌐 Portfolio: [safvanputhalath.in](https://safvanputhalath.in)
 
 ## 🌐 Socials
