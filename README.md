@@ -34,6 +34,10 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS CodeCommit](https://img.shields.io/badge/AWS_CodeCommit-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Zoho Sprints](https://img.shields.io/badge/Zoho_Sprints-E42527?style=for-the-badge&logo=zoho&logoColor=white)
 
 ## 💼 Professional Projects
 
@@ -42,9 +46,9 @@
 | **iTujar Business ERP** <br>`ZATCA Compliant` | Enterprise cloud accounting and automated e-invoicing system deployed on Android, iOS, Windows and Web. **Key achievement:** offline local sync with persistent queuing to prevent checkout revenue loss during network drops. | Flutter · Dart · SQLite · REST API | [Visit Platform](https://business.itujar.com) |
 | **iTujar POS & Kiosk** <br>`Hardware Integrated` | High-speed retail POS terminal and self-service kiosk for restaurants, cafés and gas stations. **Key achievement:** Bluetooth & USB thermal printer integration with low-latency cart state using GetX. | Flutter · GetX · POS Printing | [Visit Platform](https://pos.itujar.com) |
 | **PaperBala Route ERP** <br>`Route Automation` | Customer distribution, monthly route collection, POS billing and inventory system for newspaper agencies. **Key achievement:** replaced paper ledgers with offline agent route tracking, cutting manual labor by 80%. | Flutter · PHP · MySQL | [Live Site](https://safvanputhalath.in) |
-| **Transporters GCC Cargo** <br>`Realtime GPS` | Cargo and logistics app with real-time GPS tracking. | Flutter | [Details](https://safvanputhalath.in) |
-| **Maxcare UK Healthcare** <br>`Staff Management` | Healthcare staff management system. | Flutter | [Details](https://safvanputhalath.in) |
-| **Mubarak Doors Catalog** <br>`High Speed Web` | Fast product catalog website. | Web | [Details](https://safvanputhalath.in) |
+| **Transporters GCC Cargo** <br>`Realtime GPS` | Social logistics platform that connects shoppers with travellers heading their way, so people can send and receive items with real-time tracking, secure payments and verified users. Also lets local stores sell to customers abroad. | Flutter | [Website](https://transportersapp.com/) · [Android](https://play.google.com/store/apps/details?id=com.transportersapp.app) · [iOS](https://apps.apple.com/ae/app/transporters-app/id1609555690) |
+| **Maxcare UK Healthcare** <br>`Staff Management` | Platform for a Liverpool-based care provider where care homes can book healthcare assistants and nurses, and candidates can apply for jobs. | PHP | [Live Site](https://maxcare.uk/) |
+| **Mubarak Doors Catalog** <br>`High Speed Web` | Fast product catalog for a steel doors and windows manufacturer in Kerala, with product galleries, branch locations, WhatsApp contact and a quote request form. | Web | [Live Site](https://mubarakdoor.com/) |
 
 👉 More case studies on my portfolio: **[safvanputhalath.in](https://safvanputhalath.in)**
 
