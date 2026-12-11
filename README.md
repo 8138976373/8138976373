@@ -8,11 +8,11 @@
 ## 💫 About Me
 
 - 👨‍💻 I build scalable mobile, web and desktop applications
-- 🏢 Currently working at **iTujar**
+- 🏢 Currently working at **[iTujar](https://www.itujar.com)**, building ERP, POS and e-commerce solutions
 - 📍 Based in **KSA**
 - ⚙️ Experienced in ERP & business automation systems
 - 🌱 Always exploring state management patterns (GetX, Provider, Bloc)
-- 💬 Ask me about Flutter, Dart, Java, Kotlin , Laravel or REST APIs
+- 💬 Ask me about Flutter, Dart, Java, Kotlin, Laravel or REST APIs
 - 🌐 Portfolio: [safvanputhalath.in](https://safvanputhalath.in)
 
 ## 🌐 Socials
@@ -26,14 +26,29 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🚀 Featured Projects
+## 💼 Professional Projects
+
+| Project | What I built | Tech | Link |
+|---|---|---|---|
+| **iTujar Business ERP** <br>`ZATCA Compliant` | Enterprise cloud accounting and automated e-invoicing system deployed on Android, iOS, Windows and Web. **Key achievement:** offline local sync with persistent queuing to prevent checkout revenue loss during network drops. | Flutter · Dart · SQLite · REST API | [Visit Platform](https://business.itujar.com) |
+| **iTujar POS & Kiosk** <br>`Hardware Integrated` | High-speed retail POS terminal and self-service kiosk for restaurants, cafés and gas stations. **Key achievement:** Bluetooth & USB thermal printer integration with low-latency cart state using GetX. | Flutter · GetX · POS Printing | [Visit Platform](https://pos.itujar.com) |
+| **PaperBala Route ERP** <br>`Route Automation` | Customer distribution, monthly route collection, POS billing and inventory system for newspaper agencies. **Key achievement:** replaced paper ledgers with offline agent route tracking, cutting manual labor by 80%. | Flutter · PHP · MySQL | [Live Site](https://safvanputhalath.in) |
+| **Transporters GCC Cargo** <br>`Realtime GPS` | Cargo and logistics app with real-time GPS tracking. | Flutter | [Details](https://safvanputhalath.in) |
+| **Maxcare UK Healthcare** <br>`Staff Management` | Healthcare staff management system. | Flutter | [Details](https://safvanputhalath.in) |
+| **Mubarak Doors Catalog** <br>`High Speed Web` | Fast product catalog website. | Web | [Details](https://safvanputhalath.in) |
+
+👉 More case studies on my portfolio: **[safvanputhalath.in](https://safvanputhalath.in)**
+
+## 🚀 Open Source Projects
 
 | Project | Description | Tech |
 |---|---|---|
