@@ -37,6 +37,8 @@
 ![AWS CodeCommit](https://img.shields.io/badge/AWS_CodeCommit-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Zoho Sprints](https://img.shields.io/badge/Zoho_Sprints-E42527?style=for-the-badge&logo=zoho&logoColor=white)
 
 ## 💼 Professional Projects
